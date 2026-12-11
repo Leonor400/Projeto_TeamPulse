@@ -61,7 +61,7 @@ A base de dados tem **22 tabelas**, **31 chaves estrangeiras**, **8 restrições
 
 ![Modelo Entidade-Relação do Team Pulse](modelo-er(final).png)
 
-O traço indica o lado «um» da relação e o pé de galinha o lado «muitos». As relações N:M foram resolvidas com tabelas intermédias: `equipa_treinador` (equipa–treinador), `inscricao` (equipa–atleta) e `presenca`, `disponibilidade`, `estatistica_jogo`, `alinhamento_jogo` (atividade–atleta). `resposta` liga a atleta às perguntas dos formulários. `treinador` e `atleta` são especializações de `utilizador`.
+O pé de galinha indica o lado «muitos» da relação. As relações N:M foram resolvidas com tabelas intermédias: `equipa_treinador` (equipa–treinador), `inscricao` (equipa–atleta) e `presenca`, `disponibilidade`, `estatistica_jogo`, `alinhamento_jogo` (atividade–atleta). `resposta` liga a atleta às perguntas dos formulários. `treinador` e `atleta` são especializações de `utilizador`.
 
 ## 3. Dicionário de dados
 
@@ -396,7 +396,7 @@ insert into inscricao (id_inscricao, id_equipa, id_atleta, data_entrada, data_sa
 
 ## 5. Guia de dados
 
-A base de dados exemplo simula a época 2026/2027 da equipa **CF Benfica Sub-19 Femininos** (id_equipa 2), entre 1 de setembro e 19 de dezembro de 2026. Todos os dados são fictícios.
+A base de dados exemplo simula a época 2026/2027 da equipa **CF Benfica Sub-19 Femininos** (id_equipa 2), entre 1 de setembro e 30 de dezembro de 2026. Todos os dados são fictícios.
 
 | Tabela | Registos | O que contém |
 |---|---|---|
@@ -412,25 +412,26 @@ A base de dados exemplo simula a época 2026/2027 da equipa **CF Benfica Sub-19 
 | equipa_treinador | 4 | os 4 treinadores da equipa |
 | inscricao | 27 | plantel atual (27 atletas com número de camisola) |
 | convite_treinador | 1 | 1 convite por usar, válido até 31/07/2027 |
-| atividade | 62 | 51 treinos realizados, 8 jogos realizados e 3 jogos agendados |
-| presenca | 1377 | presenças dos 51 treinos (presentes, faltas e faltas justificadas) |
-| disponibilidade | 54 | respostas vou / não vou aos 3 jogos agendados |
-| estatistica_jogo | 127 | minutos, golos, assistências e cartões de cada atleta nos jogos |
-| alinhamento_jogo | 160 | convocadas e titulares dos jogos realizados |
-| acontecimento_jogo | 53 | golos, assistências, cartões e substituições dos jogos |
+| atividade | 77 | 58 treinos realizados, 8 treinos agendados, 9 jogos realizados e 2 jogos agendados |
+| presenca | 1377 | presenças de 51 treinos (presentes, faltas e faltas justificadas) |
+| disponibilidade | 54 | respostas vou / não vou a 3 jogos |
+| estatistica_jogo | 143 | minutos, golos, assistências e cartões de cada atleta nos jogos |
+| alinhamento_jogo | 180 | convocadas e titulares dos jogos realizados |
+| acontecimento_jogo | 61 | golos, assistências, cartões e substituições dos jogos |
 | formulario | 1 | formulário pré-jogo do jogo com o FC Porto |
 | pergunta | 12 | 12 perguntas (sim/não, escolha, escala 1–5, múltipla, texto) |
 | resposta | 0 | vazia: é preenchida pela aplicação quando as atletas respondem |
 | aviso | 4 | avisos da equipa técnica (2 fixados no topo) |
 
-**Contas de teste** (a palavra-passe de teste das restantes contas é a mesma das atletas):
+**Contas de teste:**
 
 | Perfil | Email | Palavra-passe |
 |---|---|---|
-| Treinador principal | ruben.reboredo@teampulse.test | 123 |
-| Preparador físico | rodrigo.canhoto@teampulse.test | TeamPulse#2026 |
-| Atleta | matilde.duarte@teampulse.test | TeamPulse#2026 |
+| Treinador | ruben.reboredo@teampulse.test | TeamPulse2026! |
+| Treinador | rodrigo.canhoto@teampulse.test | TeamPulse2026! |
 | Atleta | mariana.chibante@teampulse.test | TeamPulse2026! |
+| Atleta | matilde.silva@teampulse.test | TeamPulse2026! |
+| Atleta | diana.paquete@teampulse.test | TeamPulse2026! |
 
 **Código de convite de treinador** (ecrã «Criar conta»): `f3c1ddbe7d43155db782e19b6756738d`
 
@@ -448,7 +449,7 @@ A base de dados exemplo simula a época 2026/2027 da equipa **CF Benfica Sub-19 
 | 07/11/2026 | FC Famalicão | Casa | 2-2 | realizada |
 | 14/11/2026 | Racing Power FC | Fora | 0-1 | realizada |
 | 28/11/2026 | Torreense | Casa | 0-0 | realizada |
-| 05/12/2026 | FC Porto | Casa | --- | agendada |
+| 05/12/2026 | FC Porto | Casa | 0-1 | realizada |
 | 13/12/2026 | Marítimo | Fora | --- | agendada |
 | 19/12/2026 | Sporting | Casa | --- | agendada |
 
@@ -534,15 +535,15 @@ Exemplos de resultado (base de dados exemplo):
 | Atleta | Faltas |
 |---|---|
 | Catarina Lameira | 8 |
-| Íris Araújo | 7 |
-| Leonor José | 7 |
-| Mariana Pinto | 7 |
-| Mafalda Jota | 7 |
+| Mafalda Sousa | 7 |
+| Margarida Fernandes | 7 |
+| Marta Neves | 7 |
+| Rafaela Redondo | 7 |
 
 *Q25 Vitórias, empates e derrotas*
 
 | Resultado | Jogos |
 |---|---|
-| D | 4 |
+| D | 5 |
 | E | 2 |
 | V | 2 |
