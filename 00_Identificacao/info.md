@@ -43,15 +43,23 @@ Engenharia Informática
 
 # Tecnologias utilizadas
 - Figma
-- Design
 - Flutter
 - Dart
 - Node.js
-- REST
+- Express.js
+- API REST
 - MySQL
+- JWT
+- bcrypt
+- Git
 - GitHub
 - GitHub Projects
 
 # Resumo
-O Team Pulse é uma aplicação móvel destinada à gestão e acompanhamento de equipas desportivas. A aplicação pretende centralizar informação relativa a treinos, jogos, presenças, formulários e estatísticas, ajudando a comunicação e a organização entre treinadores e atletas.
-A aplicação será desenvolvida com o Clube Futebol Benfica como caso de estudo, mas será pensada de forma a poder ser utilizada por diferentes clubes, equipas e modalidades desportivas. A aplicação terá dois tipos de utilizadores principais: treinadores e atletas, com diferentes permissões e funcionalidades. Entre as principais funcionalidades encontra-se a consulta de calendário, a criação e gestão de treinos, registo de presenças através de QR Code, preenchimento de formulários e consulta de estatísticas.
+O TeamPulse é uma aplicação móvel destinada à gestão e ao acompanhamento de equipas desportivas. A aplicação permite centralizar informações relativas a treinos, jogos, presenças, formulários, avisos e estatísticas, facilitando a comunicação e a organização entre treinadores e atletas.
+
+O projeto foi desenvolvido tendo como caso de estudo o Clube Futebol Benfica, mas foi concebido de forma a poder ser utilizado por diferentes clubes, equipas e modalidades desportivas.
+
+A aplicação dispõe de dois perfis de utilizador, treinador e atleta, com diferentes permissões e funcionalidades. Entre as principais funcionalidades destacam-se a gestão do plantel, a consulta do calendário, a criação e gestão de treinos e jogos, o registo de presenças através de QR Code, a gestão de convocatórias, o registo de acontecimentos de jogo, o preenchimento de formulários, a publicação de avisos e a consulta de estatísticas individuais e coletivas.
+
+A aplicação foi desenvolvida em Flutter e Dart, utilizando um backend em Node.js, uma API REST e uma base de dados MySQL.
