@@ -59,7 +59,7 @@ A base de dados tem **22 tabelas**, **31 chaves estrangeiras**, **8 restrições
 
 ## 2. Modelo Entidade-Relação
 
-![Modelo Entidade-Relação do Team Pulse](modelo-er.png)
+![Modelo Entidade-Relação do Team Pulse](modelo-er(final).png)
 
 O traço indica o lado «um» da relação e o pé de galinha o lado «muitos». As relações N:M foram resolvidas com tabelas intermédias: `equipa_treinador` (equipa–treinador), `inscricao` (equipa–atleta) e `presenca`, `disponibilidade`, `estatistica_jogo`, `alinhamento_jogo` (atividade–atleta). `resposta` liga a atleta às perguntas dos formulários. `treinador` e `atleta` são especializações de `utilizador`.
 
