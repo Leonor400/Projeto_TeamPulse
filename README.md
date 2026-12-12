@@ -6,6 +6,7 @@ Aplicação móvel para gestão e acompanhamento de equipas desportivas.
 - [Relatório Intermédio](Documentos/g02-relatorio-intermedio.pdf)
 - [Relatório Final](Documentos/g02-relatorio-final.pdf)
 - [Relatório Final (markdown)](Documentos/g02-relatorio-final.md)
+- [Poster](Documentos/g02-poster.pdf)
 
 ## Documentação técnica
 - [BD Report](04_Documentacao_Tecnica/BD-Report.md)
